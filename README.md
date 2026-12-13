@@ -1,3 +1,11 @@
+# Pancake sorting: a 13/12 lower bound
+
+We prove that the worst-case number of unsigned prefix reversals satisfies **D(n) ≥ 26⌊n/24⌋ for every n ≥ 24**. In particular, the worst case requires at least (13/12)n − O(1) flips.
+
+The proof uses reproducible computer checks for finitely many local cases. The full Lean formalization of 13/12 is still in progress.
+
+[Preprint (PDF)](pancake-sorting-preprint-13-12.pdf) · [TeX and verifiers](pancake-sorting-arxiv-source-13-12.zip) · [Lean development snapshot and earlier results](STRONGER-BOUNDS.md)
+
 # A 14/13 lower bound for pancake sorting
 
 For ordinary unsigned prefix reversals, the worst-case number of flips on
